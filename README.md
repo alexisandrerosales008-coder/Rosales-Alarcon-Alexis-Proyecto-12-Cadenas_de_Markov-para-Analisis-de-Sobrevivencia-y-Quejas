@@ -29,9 +29,9 @@ El pipeline procesa de forma automatizada multiples archivos heterogeneos (.CSV 
 
 Debido al peso de los archivos originales utilizados en el proyecto, las bases de datos del proyecto están alojadas en los siguientes enlaces de descarga directa:
 
-* **[Descargar Consulta F Eventos 2018-2026 (.zip - 20.2 MB)](PEGA_AQUI_EL_ENLACE_COMPLETO_1)**
-* **[Descargar Consultas C1 Emergencia 2018-2026 (.zip - 17.1 MB)](PEGA_AQUI_EL_ENLACE_COMPLETO_2)**
-* **[Descargar Sinadef Fallecidos y CSalud01 INEI (.zip - 50.6 MB)](PEGA_AQUI_EL_ENLACE_COMPLETO_3)**
+* **[Descargar Consulta F Eventos 2018-2026 (.zip - 20.2 MB)](https://github.com/alexisandrerosales008-coder/Rosales-Alarcon-Alexis-Proyecto-12-Cadenas_de_Markov-para-Analisis-de-Sobrevivencia-y-Quejas/releases/download/v1.0/Consulta.F.Eventos.2018-2026.zip)**
+* **[Descargar Consultas C1 Emergencia 2018-2026 (.zip - 17.1 MB)](https://github.com/alexisandrerosales008-coder/Rosales-Alarcon-Alexis-Proyecto-12-Cadenas_de_Markov-para-Analisis-de-Sobrevivencia-y-Quejas/releases/download/v1.0/Consultas.C1.Emergencia.2018-2026.zip)**
+* **[Descargar Sinadef Fallecidos y CSalud01 INEI (.zip - 50.6 MB)](https://github.com/alexisandrerosales008-coder/Rosales-Alarcon-Alexis-Proyecto-12-Cadenas_de_Markov-para-Analisis-de-Sobrevivencia-y-Quejas/releases/download/v1.0/Sinadef.Fallecidos.y.CSalud01.INEI.zip)**
 
 
 
