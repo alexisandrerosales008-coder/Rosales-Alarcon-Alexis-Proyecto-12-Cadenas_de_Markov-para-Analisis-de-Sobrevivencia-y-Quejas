@@ -25,21 +25,14 @@ El pipeline procesa de forma automatizada multiples archivos heterogeneos (.CSV 
 
 ---
 
-## Descarga de Datasets
+## Descarga de Bases de Datos (Datasets)
 
-Los archivos de trabajo estan empaquetados en tres archivos .zip (reemplaza TU_LINK_AQUI por tu enlace de descarga o ruta del repositorio):
+Debido al peso de los archivos originales que se utlizo en el proyecto, las bases de datos del proyecto están alojadas en los siguientes enlaces de descarga directa:
 
-1. Consultas C1 Emergencia 2018-2026_2.zip (17.95 MB comprimido / 230.23 MB descomprimido)[cite: 11]:
-   - Enlace: TU_LINK_AQUI/Consultas%20C1%20Emergencia%202018-2026_2.zip
-   - Incluye: CONSULTA C1 EMERGENCIA 2018.CSV a CONSULTA C1 EMERGENCIA 2026.CSV (9 archivos)[cite: 11].
+* **[Descargar Consulta F Eventos 2018-2026 (.zip - 20.2 MB)](https://github.com)**
+* **[Descargar Consultas C1 Emergencia 2018-2026 (.zip - 17.1 MB)](https://github.com)**
+* **[Descargar Sinadef Fallecidos y CSalud01 INEI (.zip - 50.6 MB)](https://github.com)**
 
-2. Consulta F Eventos 2018-2026_2.zip (21.17 MB comprimido / 429.16 MB descomprimido)[cite: 10]:
-   - Enlace: TU_LINK_AQUI/Consulta%20F%20Eventos%202018-2026_2.zip
-   - Incluye: CONSULTA F EVENTOS 2018.CSV a CONSULTA F EVENTOS 2026.CSV (9 archivos)[cite: 10].
-
-3. Sinadef Fallecidos y CSalud01 INEI_2.zip (53.01 MB comprimido / 395.37 MB descomprimido)[cite: 9]:
-   - Enlace: TU_LINK_AQUI/Sinadef%20Fallecidos%20y%20CSalud01%20INEI_2.zip
-   - Incluye: fallecidos_sinadef.csv (383.53 MB) y CSALUD01_2025.sav (11.84 MB)[cite: 9].
 
 ---
 
@@ -95,7 +88,4 @@ pip install numpy pandas scipy matplotlib pyreadstat
   INEI/
     CSALUD01_2025.sav
 
-### Pasos para ejecutar
-1. Sube los datasets a las rutas indicadas dentro de tu Workspace de Databricks (o ajusta las variables DIR_C1, DIR_F, DIR_SINADEF y DIR_INEI en la Celda 1).
-2. Importa el notebook .ipynb en Databricks.
-3. Ejecuta las celdas secuencialmente (Run All). La Celda 8 instal
+
