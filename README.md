@@ -51,7 +51,7 @@ El codigo esta modularizado en celdas secuenciales dentro de Databricks:
 5. Procesamiento Big Data por Chunks (Celda 7): Lectura optimizada en bloques (chunksize=150,000) para fallecidos_sinadef.csv (>380 MB) evitando desbordamiento de memoria.
 6. Lectura de Microdatos SPSS (Celda 8): Instalacion dinamica de pyreadstat y extraccion de variables sociodemograficas (QS23, QS24, QS26) y conglomerados (QHCLUSTER) de ENDES 2025.
 7. Panel Integrado y Analisis Multivariado (Celda 9): Union externa (outer merge) por (Ano, Departamento), calculo de tasas por cada 1,000 atenciones C1, Matriz de Covarianza y Matriz de Correlacion Lineal de Pearson.
-8. Distribuciones Empiricas y Escenarios Estocasticos (Celdas 10-11): Graficos de Funcion de Distribucion Acumulada Empirica (CDF) en escala log1p y simulacion de 3 escenarios markovianos agregados (Base, Mayor Presion Critica y Mejora Resolutiva).
+8. Distribuciones Empiricas y Escenarios Estocasticos (Celdas 10-12): Graficos de Funcion de Distribucion Acumulada Empirica (CDF) en escala log1p y simulacion de 3 escenarios markovianos agregados (Base, Mayor Presion Critica y Mejora Resolutiva).
 
 ---
 
