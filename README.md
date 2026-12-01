@@ -1,6 +1,7 @@
-# Rosales-Alarcon-Alexis-Proyecto-12-Cadenas_de_Markov-para-Analisis-de-Sobrevivencia-y-Quejas
+# Rosales Alarcon Alexis
+# Proyecto_12_Cadenas_de_Markov_para_Análisis_de_Sobrevivencia_y   Quejas
 Análisis agregado de salud (2018–2026) con SUSALUD (C1 y F), SINADEF e INEI ENDES 2025 mediante matriz fundamental, correlaciones departamentales y Cadenas de Markov Absorbentes en Python (Databricks).
-# Modelamiento Estocastico y Analisis Epidemiologico Agregado del Sistema de Salud Peruano (2018-2026)
+
 
 ## Descripcion del Proyecto
 
