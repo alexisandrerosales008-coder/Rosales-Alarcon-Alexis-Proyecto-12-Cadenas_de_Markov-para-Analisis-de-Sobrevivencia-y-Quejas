@@ -27,11 +27,12 @@ El pipeline procesa de forma automatizada multiples archivos heterogeneos (.CSV 
 
 ## Descarga de Bases de Datos (Datasets)
 
-Debido al peso de los archivos originales que se utlizo en el proyecto, las bases de datos del proyecto están alojadas en los siguientes enlaces de descarga directa:
+Debido al peso de los archivos originales utilizados en el proyecto, las bases de datos del proyecto están alojadas en los siguientes enlaces de descarga directa:
 
 * **[Descargar Consulta F Eventos 2018-2026 (.zip - 20.2 MB)](https://github.com)**
 * **[Descargar Consultas C1 Emergencia 2018-2026 (.zip - 17.1 MB)](https://github.com)**
 * **[Descargar Sinadef Fallecidos y CSalud01 INEI (.zip - 50.6 MB)](https://github.com)**
+
 
 
 ---
